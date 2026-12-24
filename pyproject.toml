@@ -7,7 +7,7 @@ dependencies = []
 
 [dependency-groups]
 docs = ["mkdocs-material==9.7.7"]
-agent = ["mcp==2.3.0"]
+agent = ["mcp==2.4.0"]
 dev = ["ruff==0.17.1"]
 
 [tool.uv]
